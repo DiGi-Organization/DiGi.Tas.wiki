@@ -2,6 +2,8 @@
 
 Relational interfaces and file handlers for EDSL Tas thermal simulation software files (.TIC, .TBD).
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Analytical](https://github.com/ZiolkowskiJakub/DiGi.Analytical/wiki)
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
