@@ -1,5 +1,3 @@
-# DiGi.Tas Wiki
-
 Relational interfaces and file handlers for EDSL Tas thermal simulation software files (.TIC, .TBD).
 
 * **Target Framework:** `netstandard2.0`
